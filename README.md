@@ -80,6 +80,10 @@ cp .env.example .env
 # Install dependencies
 uv sync
 
+# Pull the required models (one-time download)
+ollama pull qwen2.5:7b
+ollama pull qwen2.5:1.5b
+
 # Make sure Ollama is running
 ollama serve
 
